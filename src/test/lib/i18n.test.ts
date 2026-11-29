@@ -19,7 +19,7 @@ describe("language persistence", () => {
 			// @ts-expect-error The existing i18n entry point is JavaScript.
 			await import("../../i18n.js");
 			expect(i18nMocks.init).toHaveBeenCalledWith(
-				expect.objectContaining({ lng: "en-US" }),
+				expect.objectContaining({ lng: "zh-CN" }),
 			);
 			const [event, listener] = i18nMocks.on.mock.calls[0];
 			expect(event).toBe("languageChanged");
