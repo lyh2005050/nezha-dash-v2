@@ -53,7 +53,7 @@ export function LanguageSwitcher() {
 					})}
 				>
 					<LanguageIcon className="size-4" />
-					<span className="sr-only">Change language</span>
+					<span className="sr-only">{t("ChangeLanguage")}</span>
 				</Button>
 			</DropdownMenuTrigger>
 			<DropdownMenuContent className="flex flex-col gap-0.5" align="end">

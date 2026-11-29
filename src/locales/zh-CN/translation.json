@@ -7,6 +7,9 @@
 	"offline": "离线",
 	"whereTheTimeIs": "当前时间",
 	"refreshing": "刷新中",
+	"Search": "搜索",
+	"ChangeLanguage": "切换语言",
+	"ThemeToggle": "切换主题",
 	"info": {
 		"websocketConnecting": "WebSocket 连接中",
 		"websocketConnected": "WebSocket 连接成功",
@@ -98,7 +101,14 @@
 		"de-DE": "Deutsch",
 		"es-ES": "Español",
 		"ta-IN": "தமிழ்",
-		"ru-RU": "Русский"
+		"ru-RU": "Русский",
+		"fr": "Français",
+		"gl": "Galego",
+		"id": "Bahasa Indonesia",
+		"ja": "日本語",
+		"pt_BR": "Português (Brasil)",
+		"ro": "Română",
+		"uk": "Українська"
 	},
 	"theme": {
 		"light": "亮色",

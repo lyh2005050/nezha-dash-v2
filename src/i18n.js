@@ -63,7 +63,7 @@ const resources = {
 };
 
 const getStoredLanguage = () => {
-	return safeLocalStorage.getItem("language") || "en-US";
+	return safeLocalStorage.getItem("language") || "zh-CN";
 };
 
 i18n.use(initReactI18next).init({
