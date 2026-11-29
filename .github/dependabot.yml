@@ -1,25 +1,37 @@
-# To get started with Dependabot version updates, you'll need to specify which
-# package ecosystems to update and where the package manifests are located.
-# Please see the documentation for all configuration options:
-# https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
+# Dependabot 依赖更新规则（收窄自动更新范围，未关闭 Dependabot）
+# 说明：安全漏洞补丁 PR 由 GitHub 漏洞数据库触发，不受下方 schedule / group / allow 限制，
+#       有已知漏洞的依赖仍会自动开出修复 PR；这里约束的是常规版本升级。
+# 参考：https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
 
 version: 2
 updates:
-  - package-ecosystem: "github-actions" # GitHub Actions
+  # GitHub Actions 工具链：只跟补丁 / 小版本，并发 PR 上限 3
+  - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
-    allow:
-      - dependency-type: "all"
+      interval: "weekly"
+    open-pull-requests-limit: 3
     groups:
-      all:
+      actions-patch-minor:
         patterns:
           - "*"
+        update-types:
+          - "patch"
+          - "minor"
+
+  # npm：仅直接生产依赖（排除 devDependencies），只跟补丁 / 小版本，不拉大版本；并发 PR 上限 3
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 3
+    allow:
+      - dependency-type: "production"
     groups:
-      all:
+      production-patch-minor:
+        dependency-type: "production"
         patterns:
           - "*"
+        update-types:
+          - "patch"
+          - "minor"
