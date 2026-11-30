@@ -126,7 +126,7 @@ export default function ServerDetailOverview({
 									"text-[9px] rounded-[6px] w-fit px-1 py-0 -mt-[0.3px] dark:text-white",
 									{
 										" bg-primary": online,
-										" bg-red-600": !online,
+										" bg-rose-600": !online,
 									},
 								)}
 							>

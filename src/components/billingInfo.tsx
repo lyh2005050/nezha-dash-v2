@@ -38,7 +38,9 @@ export default function BillingInfo({
 			} catch (error) {
 				console.error(error);
 				return (
-					<div className={cn("text-[10px] text-muted-foreground text-red-600")}>
+					<div
+						className={cn("text-[10px] text-muted-foreground text-rose-600")}
+					>
 						{t("billingInfo.remaining")}: {t("billingInfo.error")}
 					</div>
 				);
@@ -97,7 +99,7 @@ export default function BillingInfo({
 					{t("billingInfo.usage-baseed")}
 				</p>
 			) : null}
-			<p className={cn("text-[10px] text-muted-foreground text-red-600")}>
+			<p className={cn("text-[10px] text-muted-foreground text-rose-600")}>
 				{t("billingInfo.expired")}: {daysLeftObject.days * -1}{" "}
 				{t("billingInfo.days")}
 			</p>

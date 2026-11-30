@@ -217,7 +217,7 @@ function ServerCardInline({
 				className={cn("grid items-center gap-2 w-40")}
 				style={{ gridTemplateColumns: "auto auto 1fr" }}
 			>
-				<span className="h-2 w-2 shrink-0 rounded-full bg-red-500 self-center"></span>
+				<span className="h-2 w-2 shrink-0 rounded-full bg-rose-500 self-center"></span>
 				<div
 					className={cn(
 						"flex items-center justify-center",

@@ -59,12 +59,12 @@ describe("basic display components", () => {
 
 		rerender(<ServerUsageBar value={71} />);
 		expect(screen.getByRole("progressbar").firstElementChild).toHaveClass(
-			"bg-orange-400",
+			"bg-pink-400",
 		);
 
 		rerender(<ServerUsageBar value={91} />);
 		expect(screen.getByRole("progressbar").firstElementChild).toHaveClass(
-			"bg-red-500",
+			"bg-rose-500",
 		);
 	});
 

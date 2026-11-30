@@ -206,7 +206,7 @@ function Header({
 						</p>
 						<span
 							className={cn("h-2 w-2 rounded-full bg-primary", {
-								"bg-red-500": !connected,
+								"bg-rose-500": !connected,
 							})}
 						></span>
 					</Button>

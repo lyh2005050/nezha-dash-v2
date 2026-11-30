@@ -96,7 +96,7 @@ function UsageBar({ value }: UsageBarProps) {
 			aria-labelledby={"Server Usage Bar"}
 			value={value}
 			indicatorClassName={
-				value > 90 ? "bg-red-500" : value > 70 ? "bg-orange-400" : "bg-primary"
+				value > 90 ? "bg-rose-500" : value > 70 ? "bg-pink-400" : "bg-primary"
 			}
 			className={"h-[3px] rounded-sm bg-secondary dark:bg-primary"}
 		/>

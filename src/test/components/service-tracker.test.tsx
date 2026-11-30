@@ -229,9 +229,9 @@ describe("ServiceTrackerClient and CycleTransferStatsClient", () => {
 		);
 
 		expect(screen.getByText("97.0% serviceTracker.uptime")).toHaveClass(
-			"text-amber-500",
+			"text-pink-500",
 		);
-		expect(screen.getByText("180ms")).toHaveClass("text-amber-500");
+		expect(screen.getByText("180ms")).toHaveClass("text-pink-500");
 
 		rerender(
 			<ServiceTrackerClient

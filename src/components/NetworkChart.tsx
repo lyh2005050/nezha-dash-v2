@@ -139,7 +139,7 @@ export function NetworkChart({
 			{hasError && (
 				<div
 					role="status"
-					className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-xs"
+					className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-pink-500/40 bg-pink-500/10 px-3 py-2 text-xs"
 				>
 					<p>{t("monitor.staleData")}</p>
 					{retryButton}
@@ -334,7 +334,7 @@ export const NetworkChartClient = React.memo(function NetworkChart({
 								<span className="text-primary dark:text-primary">
 									↓{stats.minDelay?.toFixed(0) ?? "—"}
 								</span>
-								<span className="text-red-600 dark:text-red-500">
+								<span className="text-rose-600 dark:text-rose-500">
 									↑{stats.maxDelay?.toFixed(0) ?? "—"}
 								</span>
 								{avgPacketLoss !== null && (

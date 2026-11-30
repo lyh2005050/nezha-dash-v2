@@ -120,12 +120,12 @@ export default function ServerOverview({
 					setStatus("offline");
 				}}
 				className={cn(
-					"cursor-pointer ring-1 transition-all hover:ring-red-500 dark:hover:ring-red-600",
+					"cursor-pointer ring-1 transition-all hover:ring-rose-500 dark:hover:ring-rose-600",
 					{
 						"bg-card/70": customBackgroundImage,
 					},
 					{
-						"border-transparent ring-2 ring-red-500 dark:ring-red-600":
+						"border-transparent ring-2 ring-rose-500 dark:ring-rose-600":
 							status === "offline",
 					},
 				)}
@@ -143,7 +143,7 @@ export default function ServerOverview({
 						</p>
 						<div className="flex items-center gap-2">
 							<span className="relative flex h-2 w-2">
-								<span className="relative inline-flex h-2 w-2 rounded-full bg-red-500"></span>
+								<span className="relative inline-flex h-2 w-2 rounded-full bg-rose-500"></span>
 							</span>
 							<NumericText value={offline} className="text-lg font-semibold" />
 						</div>

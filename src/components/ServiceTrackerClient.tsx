@@ -36,19 +36,19 @@ export const ServiceTrackerClient: React.FC<ServiceTrackerProps> = ({
 
 	const getUptimeColor = (uptime: number) => {
 		if (uptime >= 99) return "text-primary";
-		if (uptime >= 95) return "text-amber-500";
+		if (uptime >= 95) return "text-pink-500";
 		return "text-rose-500";
 	};
 
 	const getDelayColor = (delay: number) => {
 		if (delay < 100) return "text-primary";
-		if (delay < 300) return "text-amber-500";
+		if (delay < 300) return "text-pink-500";
 		return "text-rose-500";
 	};
 
 	const getStatusColor = (uptime: number) => {
 		if (uptime >= 99) return "bg-primary";
-		if (uptime >= 95) return "bg-amber-500";
+		if (uptime >= 95) return "bg-pink-500";
 		return "bg-rose-500";
 	};
 
@@ -105,7 +105,7 @@ export const ServiceTrackerClient: React.FC<ServiceTrackerProps> = ({
 										"after:absolute after:inset-0 after:rounded-[4px] after:shadow-[inset_0_1px_--theme(--color-white/10%)]",
 										day.completed
 											? "bg-linear-to-b from-primary/90 to-primary shadow-[0_1px_2px_--theme(--color-primary/30%)]"
-											: "bg-linear-to-b from-red-500/80 to-red-600/90 shadow-[0_1px_2px_--theme(--color-red-600/30%)]",
+											: "bg-linear-to-b from-rose-500/80 to-rose-600/90 shadow-[0_1px_2px_--theme(--color-rose-600/30%)]",
 									)}
 								/>
 							</TooltipTrigger>
@@ -122,7 +122,7 @@ export const ServiceTrackerClient: React.FC<ServiceTrackerProps> = ({
 											<span
 												className={cn(
 													"text-xs font-medium",
-													day.uptime > 95 ? "text-primary" : "text-red-500",
+													day.uptime > 95 ? "text-primary" : "text-rose-500",
 												)}
 											>
 												{day.uptime.toFixed(1)}%
@@ -138,8 +138,8 @@ export const ServiceTrackerClient: React.FC<ServiceTrackerProps> = ({
 													day.delay < 100
 														? "text-primary"
 														: day.delay < 300
-															? "text-yellow-500"
-															: "text-red-500",
+															? "text-pink-500"
+															: "text-rose-500",
 												)}
 											>
 												{day.delay.toFixed(0)}ms

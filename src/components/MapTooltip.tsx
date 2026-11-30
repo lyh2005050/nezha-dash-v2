@@ -60,7 +60,7 @@ const MapTooltip = memo(function MapTooltip() {
 						}}
 					>
 						<span
-							className={`h-1.5 w-1.5 shrink-0 rounded-full ${server.status ? "bg-primary" : "bg-red-500"}`}
+							className={`h-1.5 w-1.5 shrink-0 rounded-full ${server.status ? "bg-primary" : "bg-rose-500"}`}
 						/>
 						<span className="text-xs">{server.name}</span>
 					</button>

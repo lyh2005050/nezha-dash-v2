@@ -706,7 +706,7 @@ export default function ServerDetailOnlineHistory({
 																		chip.ongoing
 																			? periodMode === "online"
 																				? "bg-accent text-primary dark:bg-primary/10 dark:text-primary"
-																				: "bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-400"
+																				: "bg-pink-50 text-pink-700 dark:bg-pink-500/10 dark:text-pink-400"
 																			: "bg-muted text-muted-foreground hover:bg-secondary/70 dark:bg-primary dark:text-primary dark:hover:bg-primary",
 																	)}
 																>
