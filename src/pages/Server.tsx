@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useMemo } from "react";
+import ActiveAlerts from "@/components/ActiveAlerts";
 import GlobalMap from "@/components/GlobalMap";
 import HomeSkeleton from "@/components/loading/HomeSkeleton";
 import ServerOverview from "@/components/ServerOverview";
@@ -109,6 +110,7 @@ export default function Servers({
 				upSpeed={upSpeed}
 				downSpeed={downSpeed}
 			/>
+			<ActiveAlerts />
 			<ServerControls
 				{...preferences}
 				{...sort}

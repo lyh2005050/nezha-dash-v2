@@ -238,3 +238,21 @@ export interface OnlineHistoryResponse {
 	success: boolean;
 	data: OnlineHistoryData;
 }
+
+export interface AlertEvent {
+	id: number;
+	rule_id: number;
+	server_id: number;
+	server_name: string;
+	level: string;
+	status: string;
+	message: string;
+	detail?: string;
+	created_at: string;
+	resolved_at?: string;
+}
+
+export interface AlertEventResponse {
+	success: boolean;
+	data: AlertEvent[];
+}

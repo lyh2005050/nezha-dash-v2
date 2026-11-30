@@ -215,5 +215,8 @@
 		"expandMore": "展开更多",
 		"today": "今天"
 	},
-	"retry": "重试"
+	"retry": "重试",
+	"alert": {
+		"activeAlerts": "当前告警"
+	}
 }

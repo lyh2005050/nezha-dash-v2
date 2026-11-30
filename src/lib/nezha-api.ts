@@ -1,5 +1,6 @@
 import { type ApiRequestOptions, requestJson } from "@/lib/http";
 import type {
+	AlertEventResponse,
 	LoginUserResponse,
 	MetricPeriod,
 	MetricType,
@@ -120,6 +121,16 @@ export const fetchServerOnlineHistory = async (
 	const query = days ? `?days=${days}` : "";
 	const data = await requestJson<OnlineHistoryResponse>(
 		`/api/v1/server/${server_id}/online-history${query}`,
+		options,
+	);
+	return data;
+};
+
+export const fetchActiveAlertEvents = async (
+	options?: ApiRequestOptions,
+): Promise<AlertEventResponse> => {
+	const data = await requestJson<AlertEventResponse>(
+		"/api/v1/alert-event/active",
 		options,
 	);
 	return data;

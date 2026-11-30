@@ -214,5 +214,8 @@
 		"expandMore": "Expand more",
 		"today": "Today"
 	},
-	"retry": "Try again"
+	"retry": "Try again",
+	"alert": {
+		"activeAlerts": "Active Alerts"
+	}
 }
