@@ -21,15 +21,15 @@ export default function TabSwitch({
 			<div
 				ref={containerRef}
 				className={cn(
-					"relative flex items-center gap-1 rounded-[50px] bg-stone-100 p-[3px] dark:bg-stone-800",
+					"relative flex items-center gap-1 rounded-[50px] bg-muted p-[3px] dark:bg-primary",
 					{
-						"bg-stone-100/70 dark:bg-stone-800/70": customBackgroundImage,
+						"bg-muted/70 dark:bg-primary/70": customBackgroundImage,
 					},
 				)}
 			>
 				{indicator && (
 					<div
-						className="active-indicator-fade-in absolute left-0 top-0 z-10 content-center bg-white shadow-lg shadow-black/5 dark:bg-stone-700 dark:shadow-white/5"
+						className="active-indicator-fade-in absolute left-0 top-0 z-10 content-center bg-white shadow-lg shadow-black/5 dark:bg-primary dark:shadow-white/5"
 						style={{
 							borderRadius: 46,
 							height: indicator.height,
@@ -52,10 +52,10 @@ export default function TabSwitch({
 							setCurrentTab(tab);
 						}}
 						className={cn(
-							"relative cursor-pointer rounded-3xl px-2.5 py-2 text-[13px] font-semibold transition-all duration-500   ease-in-out hover:text-stone-950  hover:dark:text-stone-50",
+							"relative cursor-pointer rounded-3xl px-2.5 py-2 text-[13px] font-semibold transition-all duration-500   ease-in-out hover:text-foreground  hover:dark:text-primary",
 							currentTab === tab
 								? "text-black dark:text-white"
-								: "text-stone-400 dark:text-stone-500",
+								: "text-muted-foreground dark:text-muted-foreground",
 						)}
 					>
 						<div className="relative z-20 flex items-center gap-1">

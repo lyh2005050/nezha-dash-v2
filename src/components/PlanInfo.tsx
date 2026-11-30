@@ -73,7 +73,7 @@ export default function PlanInfo({
 					<p
 						key={index}
 						className={cn(
-							"text-[9px] bg-stone-600 text-stone-200 dark:bg-stone-800 dark:text-stone-300  w-fit rounded-[5px] px-[3px] py-[1.5px]",
+							"text-[9px] bg-accent text-primary dark:bg-primary dark:text-primary  w-fit rounded-[5px] px-[3px] py-[1.5px]",
 						)}
 					>
 						{extra}

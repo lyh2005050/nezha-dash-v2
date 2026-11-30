@@ -80,7 +80,7 @@
 	::before,
 	::backdrop,
 	::file-selector-button {
-		border-color: var(--color-gray-200, currentcolor);
+		border-color: var(--color-border, currentcolor);
 	}
 }
 
@@ -233,7 +233,7 @@
 }
 
 ::selection {
-	@apply bg-stone-300 dark:bg-stone-800;
+	@apply bg-secondary dark:bg-primary;
 }
 
 .hamster-loading-wrapper {

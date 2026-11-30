@@ -183,7 +183,7 @@ export function InteractiveMap({
 								className={
 									isHighlighted
 										? "fill-primary hover:fill-primary    dark:fill-primary dark:hover:fill-primary transition-all cursor-pointer"
-										: "fill-neutral-200/50 dark:fill-neutral-800 stroke-neutral-300/40 dark:stroke-neutral-700 stroke-[0.5]"
+										: "fill-secondary/50 dark:fill-primary stroke-primary/40 dark:stroke-primary stroke-[0.5]"
 								}
 								onMouseEnter={() => {
 									if (!isHighlighted) {

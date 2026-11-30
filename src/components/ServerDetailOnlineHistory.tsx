@@ -98,7 +98,7 @@ function WindowShade({
 					aria-label={label}
 					data-testid={striped ? "outside-window" : "unrecorded-window"}
 					className={cn(
-						"absolute inset-y-0 text-stone-300 focus-visible:outline-2 focus-visible:outline-ring dark:text-stone-600",
+						"absolute inset-y-0 text-primary focus-visible:outline-2 focus-visible:outline-ring dark:text-muted-foreground",
 						!striped && "bg-background/80",
 					)}
 					style={{
@@ -364,7 +364,7 @@ export default function ServerDetailOnlineHistory({
 								"size-2 rounded-full",
 								online.currently_online
 									? "bg-primary"
-									: "bg-stone-400 dark:bg-stone-500",
+									: "bg-accent dark:bg-accent",
 							)}
 						/>
 						{online.currently_online ? t("online") : t("offline")}
@@ -391,13 +391,13 @@ export default function ServerDetailOnlineHistory({
 						online &&
 						(isDesktop ? (
 							<div
-								className="grid grid-cols-4 divide-x divide-stone-100 dark:divide-stone-800"
+								className="grid grid-cols-4 divide-x divide-border dark:divide-border"
 								data-testid="summary-desktop"
 							>
 								<SummaryMetric
 									label={t("serverOnlineHistory.onlineRate")}
 									footer={
-										<div className="h-1 w-20 overflow-hidden rounded-full bg-stone-100 dark:bg-stone-800">
+										<div className="h-1 w-20 overflow-hidden rounded-full bg-muted dark:bg-primary">
 											<div
 												className="h-full rounded-full bg-primary"
 												style={{
@@ -445,7 +445,7 @@ export default function ServerDetailOnlineHistory({
 											<span className="shrink-0 text-2xl font-medium leading-7 tracking-tight tabular-nums">
 												{online.online_rate.toFixed(1)}%
 											</span>
-											<div className="h-1 w-20 overflow-hidden rounded-full bg-stone-100 dark:bg-stone-800">
+											<div className="h-1 w-20 overflow-hidden rounded-full bg-muted dark:bg-primary">
 												<div
 													className="h-full rounded-full bg-primary"
 													style={{
@@ -474,7 +474,7 @@ export default function ServerDetailOnlineHistory({
 										)}
 									</div>
 								</div>
-								<div className="grid grid-cols-2 gap-4 border-t border-stone-100 pt-3 dark:border-stone-800">
+								<div className="grid grid-cols-2 gap-4 border-t border-border pt-3 dark:border-border">
 									<SummaryBox label={t("serverOnlineHistory.totalOnline")}>
 										<span className="text-lg font-medium leading-6 tracking-tight tabular-nums text-foreground">
 											{formatDuration(online.total_online_seconds)}
@@ -523,7 +523,7 @@ export default function ServerDetailOnlineHistory({
 											</span>
 										</div>
 										<div className="relative">
-											<div className="relative h-2 overflow-hidden rounded-full bg-stone-200/70 dark:bg-stone-700">
+											<div className="relative h-2 overflow-hidden rounded-full bg-secondary/70 dark:bg-primary">
 												<WindowShade
 													left={0}
 													width={day.window.leftPct}
@@ -592,10 +592,10 @@ export default function ServerDetailOnlineHistory({
 																type="button"
 																data-testid="data-cutoff"
 																aria-label={`${t("serverOnlineHistory.dataCutoff")} ${day.window.end.format("HH:mm:ss")}`}
-																className="absolute -top-0.5 -bottom-0.5 w-px bg-stone-500 dark:bg-stone-400"
+																className="absolute -top-0.5 -bottom-0.5 w-px bg-accent dark:bg-accent"
 																style={{ left: `${day.window.rightPct}%` }}
 															>
-																<span className="absolute -top-0.5 left-1/2 size-1.5 -translate-x-1/2 rounded-full bg-stone-500 dark:bg-stone-400" />
+																<span className="absolute -top-0.5 left-1/2 size-1.5 -translate-x-1/2 rounded-full bg-accent dark:bg-accent" />
 															</button>
 														</TooltipTrigger>
 														<TooltipContent>
@@ -707,7 +707,7 @@ export default function ServerDetailOnlineHistory({
 																			? periodMode === "online"
 																				? "bg-accent text-primary dark:bg-primary/10 dark:text-primary"
 																				: "bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-400"
-																			: "bg-stone-100 text-stone-600 hover:bg-stone-200/70 dark:bg-stone-800 dark:text-stone-300 dark:hover:bg-stone-700",
+																			: "bg-muted text-muted-foreground hover:bg-secondary/70 dark:bg-primary dark:text-primary dark:hover:bg-primary",
 																	)}
 																>
 																	{chip.ongoing && (

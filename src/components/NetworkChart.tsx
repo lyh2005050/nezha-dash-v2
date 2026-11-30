@@ -320,7 +320,7 @@ export const NetworkChartClient = React.memo(function NetworkChart({
 					<button
 						key={key}
 						data-active={activeCharts.includes(key)}
-						className={`relative z-30 flex cursor-pointer grow basis-0 flex-col justify-center gap-1 border-b border-neutral-200 dark:border-neutral-800 px-6 py-4 text-left data-[active=true]:bg-muted/50 sm:border-l sm:border-t-0 sm:px-6`}
+						className={`relative z-30 flex cursor-pointer grow basis-0 flex-col justify-center gap-1 border-b border-border dark:border-border px-6 py-4 text-left data-[active=true]:bg-muted/50 sm:border-l sm:border-t-0 sm:px-6`}
 						onClick={() => handleButtonClick(key)}
 					>
 						<span className="whitespace-nowrap text-xs text-muted-foreground">
@@ -633,7 +633,7 @@ export const NetworkChartClient = React.memo(function NetworkChart({
 						)}
 						{activeCharts.length > 0 && (
 							<button
-								className="absolute -top-2 right-1 z-10 text-xs px-2 py-1 bg-stone-100/80 dark:bg-stone-800/80 backdrop-blur-xs rounded-[5px] text-muted-foreground hover:text-foreground transition-colors"
+								className="absolute -top-2 right-1 z-10 text-xs px-2 py-1 bg-muted/80 dark:bg-primary/80 backdrop-blur-xs rounded-[5px] text-muted-foreground hover:text-foreground transition-colors"
 								onClick={clearAllSelections}
 							>
 								{t("monitor.clearSelections", "Clear")} ({activeCharts.length})

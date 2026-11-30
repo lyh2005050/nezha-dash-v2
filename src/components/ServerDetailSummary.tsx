@@ -98,7 +98,7 @@ function UsageBar({ value }: UsageBarProps) {
 			indicatorClassName={
 				value > 90 ? "bg-red-500" : value > 70 ? "bg-orange-400" : "bg-primary"
 			}
-			className={"h-[3px] rounded-sm bg-stone-200 dark:bg-stone-800"}
+			className={"h-[3px] rounded-sm bg-secondary dark:bg-primary"}
 		/>
 	);
 }

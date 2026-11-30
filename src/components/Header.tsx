@@ -287,7 +287,7 @@ export function RefreshToast() {
 	if (!needReconnect) return null;
 
 	return (
-		<div className="refresh-toast-animate fixed left-1/2 -translate-x-1/2 top-8 z-999 flex items-center justify-between gap-4 rounded-[50px] border border-solid bg-white px-2 py-1.5 shadow-xl shadow-black/5 dark:border-stone-700 dark:bg-stone-800 dark:shadow-none">
+		<div className="refresh-toast-animate fixed left-1/2 -translate-x-1/2 top-8 z-999 flex items-center justify-between gap-4 rounded-[50px] border border-solid bg-white px-2 py-1.5 shadow-xl shadow-black/5 dark:border-border dark:bg-primary dark:shadow-none">
 			<section className="flex items-center gap-1.5">
 				<LoadingSpinner />
 				<p className="text-[12.5px] font-medium">{t("refreshing")}...</p>

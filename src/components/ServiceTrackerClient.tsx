@@ -55,7 +55,7 @@ export const ServiceTrackerClient: React.FC<ServiceTrackerProps> = ({
 	return (
 		<div
 			className={cn(
-				"w-full space-y-3 bg-white px-4 py-4  rounded-lg border bg-card text-card-foreground shadow-lg shadow-neutral-200/40 dark:shadow-none",
+				"w-full space-y-3 bg-white px-4 py-4  rounded-lg border bg-card text-card-foreground shadow-lg shadow-primary/40 dark:shadow-none",
 				className,
 				{
 					"bg-card/70": customBackgroundImage,
@@ -153,7 +153,7 @@ export const ServiceTrackerClient: React.FC<ServiceTrackerProps> = ({
 				))}
 			</div>
 
-			<div className="flex justify-between text-xs text-stone-500 dark:text-stone-400">
+			<div className="flex justify-between text-xs text-muted-foreground dark:text-muted-foreground">
 				<span>30 {t("serviceTracker.daysAgo")}</span>
 				<span>{t("serviceTracker.today")}</span>
 			</div>

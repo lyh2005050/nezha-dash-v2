@@ -61,7 +61,7 @@ function ServerCard({
 	return online ? (
 		<Card
 			className={cn(
-				"flex cursor-pointer flex-col items-center justify-start gap-3 p-3 transition-all hover:shadow-sm hover:ring-stone-300 md:px-5 dark:hover:ring-stone-700",
+				"flex cursor-pointer flex-col items-center justify-start gap-3 p-3 transition-all hover:shadow-sm hover:ring-ring md:px-5 dark:hover:ring-ring",
 				{
 					"flex-col": fixedTopServerName,
 					"lg:flex-row": !fixedTopServerName,
@@ -202,13 +202,13 @@ function ServerCard({
 					<section className={"flex items-center w-full justify-between gap-1"}>
 						<Badge
 							variant="secondary"
-							className="items-center flex-1 justify-center rounded-[8px] text-nowrap text-[11px] border-muted-50 shadow-md shadow-neutral-200/30 dark:shadow-none"
+							className="items-center flex-1 justify-center rounded-[8px] text-nowrap text-[11px] border-muted-50 shadow-md shadow-primary/30 dark:shadow-none"
 						>
 							{t("serverCard.upload")}:{formatBytes(net_out_transfer)}
 						</Badge>
 						<Badge
 							variant="outline"
-							className="items-center flex-1 justify-center rounded-[8px] text-nowrap text-[11px] shadow-md shadow-neutral-200/30 dark:shadow-none"
+							className="items-center flex-1 justify-center rounded-[8px] text-nowrap text-[11px] shadow-md shadow-primary/30 dark:shadow-none"
 						>
 							{t("serverCard.download")}:{formatBytes(net_in_transfer)}
 						</Badge>
