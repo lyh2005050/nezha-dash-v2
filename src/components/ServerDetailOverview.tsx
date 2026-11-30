@@ -125,7 +125,7 @@ export default function ServerDetailOverview({
 								className={cn(
 									"text-[9px] rounded-[6px] w-fit px-1 py-0 -mt-[0.3px] dark:text-white",
 									{
-										" bg-green-800": online,
+										" bg-primary": online,
 										" bg-red-600": !online,
 									},
 								)}

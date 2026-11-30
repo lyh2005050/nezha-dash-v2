@@ -331,7 +331,7 @@ export const NetworkChartClient = React.memo(function NetworkChart({
 								{lastDelay == null ? "—" : `${lastDelay.toFixed(2)}ms`}
 							</span>
 							<div className="flex items-center gap-2 text-[12px]">
-								<span className="text-green-600 dark:text-green-400">
+								<span className="text-primary dark:text-primary">
 									↓{stats.minDelay?.toFixed(0) ?? "—"}
 								</span>
 								<span className="text-red-600 dark:text-red-500">

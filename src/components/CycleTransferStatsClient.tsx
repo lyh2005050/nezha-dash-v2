@@ -43,7 +43,7 @@ export const CycleTransferStatsClient: React.FC<
 							<span className="text-sm font-medium text-neutral-800 dark:text-neutral-200">
 								{serverName}
 							</span>
-							<div className="bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-2 py-0.5 rounded text-xs font-medium">
+							<div className="bg-primary/10 text-primary dark:text-primary px-2 py-0.5 rounded text-xs font-medium">
 								{name}
 							</div>
 						</div>
@@ -67,7 +67,7 @@ export const CycleTransferStatsClient: React.FC<
 							<div className="relative h-1.5">
 								<div className="absolute inset-0 bg-neutral-100 dark:bg-neutral-800 rounded-full" />
 								<div
-									className="absolute inset-0 bg-emerald-500 rounded-full transition-all duration-300"
+									className="absolute inset-0 bg-primary rounded-full transition-all duration-300"
 									style={{ width: `${Math.min(progress, 100)}%` }}
 								/>
 							</div>

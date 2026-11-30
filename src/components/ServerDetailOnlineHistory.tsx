@@ -363,7 +363,7 @@ export default function ServerDetailOnlineHistory({
 							className={cn(
 								"size-2 rounded-full",
 								online.currently_online
-									? "bg-green-500"
+									? "bg-primary"
 									: "bg-stone-400 dark:bg-stone-500",
 							)}
 						/>
@@ -399,7 +399,7 @@ export default function ServerDetailOnlineHistory({
 									footer={
 										<div className="h-1 w-20 overflow-hidden rounded-full bg-stone-100 dark:bg-stone-800">
 											<div
-												className="h-full rounded-full bg-green-500"
+												className="h-full rounded-full bg-primary"
 												style={{
 													width: `${Math.min(100, Math.max(0, online.online_rate))}%`,
 												}}
@@ -447,7 +447,7 @@ export default function ServerDetailOnlineHistory({
 											</span>
 											<div className="h-1 w-20 overflow-hidden rounded-full bg-stone-100 dark:bg-stone-800">
 												<div
-													className="h-full rounded-full bg-green-500"
+													className="h-full rounded-full bg-primary"
 													style={{
 														width: `${Math.min(100, Math.max(0, online.online_rate))}%`,
 													}}
@@ -543,8 +543,8 @@ export default function ServerDetailOnlineHistory({
 															<div
 																data-testid="online-segment"
 																className={cn(
-																	"absolute inset-y-0 cursor-pointer rounded-full bg-green-500/90 transition-colors hover:bg-green-600",
-																	segment.live && "bg-green-500",
+																	"absolute inset-y-0 cursor-pointer rounded-full bg-primary/90 transition-colors hover:bg-primary",
+																	segment.live && "bg-primary",
 																)}
 																style={{
 																	left: `${segment.leftPct}%`,
@@ -705,7 +705,7 @@ export default function ServerDetailOnlineHistory({
 																		"inline-flex max-w-full items-center gap-1.5 rounded-[6px] px-2 py-1.5 text-xs tabular-nums transition-colors cursor-default",
 																		chip.ongoing
 																			? periodMode === "online"
-																				? "bg-green-50 text-green-700 dark:bg-green-500/10 dark:text-green-400"
+																				? "bg-accent text-primary dark:bg-primary/10 dark:text-primary"
 																				: "bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-400"
 																			: "bg-stone-100 text-stone-600 hover:bg-stone-200/70 dark:bg-stone-800 dark:text-stone-300 dark:hover:bg-stone-700",
 																	)}

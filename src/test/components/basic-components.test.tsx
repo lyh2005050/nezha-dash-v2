@@ -54,7 +54,7 @@ describe("basic display components", () => {
 	it("renders server usage colors for healthy, warning, and critical values", () => {
 		const { rerender } = render(<ServerUsageBar value={70} />);
 		expect(screen.getByRole("progressbar").firstElementChild).toHaveClass(
-			"bg-green-500",
+			"bg-primary",
 		);
 
 		rerender(<ServerUsageBar value={71} />);

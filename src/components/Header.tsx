@@ -205,7 +205,7 @@ function Header({
 							{connected ? t("online") : t("offline")}
 						</p>
 						<span
-							className={cn("h-2 w-2 rounded-full bg-green-500", {
+							className={cn("h-2 w-2 rounded-full bg-primary", {
 								"bg-red-500": !connected,
 							})}
 						></span>

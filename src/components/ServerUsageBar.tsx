@@ -15,7 +15,7 @@ export default function ServerUsageBar({ value }: ServerUsageBarProps) {
 					? "bg-red-500"
 					: value > 70
 						? "bg-orange-400"
-						: "bg-green-500"
+						: "bg-primary"
 			}
 			className={"h-[3px] rounded-sm"}
 		/>

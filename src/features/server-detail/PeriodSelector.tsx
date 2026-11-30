@@ -89,7 +89,7 @@ export function PeriodSelector({
 						>
 							<div className="relative z-20 flex items-center gap-1.5">
 								{period.value === "realtime" && (
-									<span className="inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500 dark:bg-emerald-400"></span>
+									<span className="inline-flex rounded-full h-1.5 w-1.5 bg-primary dark:bg-primary"></span>
 								)}
 								{period.label}
 							</div>

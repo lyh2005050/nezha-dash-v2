@@ -56,7 +56,7 @@ export default function BillingInfo({
 					{parsedData.billingDataMod.cycle}
 				</p>
 			) : parsedData.billingDataMod.amount === "0" ? (
-				<p className={cn("text-[10px] text-green-600 ")}>
+				<p className={cn("text-[10px] text-primary ")}>
 					{t("billingInfo.free")}
 				</p>
 			) : parsedData.billingDataMod.amount === "-1" ? (
@@ -89,7 +89,7 @@ export default function BillingInfo({
 					{parsedData.billingDataMod.cycle}
 				</p>
 			) : parsedData.billingDataMod.amount === "0" ? (
-				<p className={cn("text-[10px] text-green-600 ")}>
+				<p className={cn("text-[10px] text-primary ")}>
 					{t("billingInfo.free")}
 				</p>
 			) : parsedData.billingDataMod.amount === "-1" ? (

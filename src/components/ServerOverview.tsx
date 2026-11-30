@@ -54,7 +54,7 @@ export default function ServerOverview({
 					setStatus("all");
 				}}
 				className={cn(
-					"group cursor-pointer transition-all hover:ring-blue-500 dark:hover:ring-blue-600",
+					"group cursor-pointer transition-all hover:ring-ring dark:hover:ring-ring",
 					{
 						"bg-card/70": customBackgroundImage,
 					},
@@ -73,7 +73,7 @@ export default function ServerOverview({
 						</p>
 						<div className="flex items-center gap-2">
 							<span className="relative flex h-2 w-2">
-								<span className="relative inline-flex h-2 w-2 rounded-full bg-blue-500"></span>
+								<span className="relative inline-flex h-2 w-2 rounded-full bg-primary"></span>
 							</span>
 							<NumericText value={total} className="text-lg font-semibold" />
 						</div>
@@ -85,12 +85,12 @@ export default function ServerOverview({
 					setStatus("online");
 				}}
 				className={cn(
-					"cursor-pointer ring-1 transition-all hover:ring-green-500 dark:hover:ring-green-600",
+					"cursor-pointer ring-1 transition-all hover:ring-ring dark:hover:ring-ring",
 					{
 						"bg-card/70": customBackgroundImage,
 					},
 					{
-						"border-transparent ring-2 ring-green-500 dark:ring-green-600":
+						"border-transparent ring-2 ring-ring dark:ring-ring":
 							status === "online",
 					},
 				)}
@@ -108,7 +108,7 @@ export default function ServerOverview({
 						</p>
 						<div className="flex items-center gap-2">
 							<span className="relative flex h-2 w-2">
-								<span className="relative inline-flex h-2 w-2 rounded-full bg-green-500"></span>
+								<span className="relative inline-flex h-2 w-2 rounded-full bg-primary"></span>
 							</span>
 							<NumericText value={online} className="text-lg font-semibold" />
 						</div>
@@ -152,7 +152,7 @@ export default function ServerOverview({
 			</Card>
 			<Card
 				className={cn(
-					"group ring-1 hover:ring-purple-500 dark:hover:ring-purple-600",
+					"group ring-1 hover:ring-ring dark:hover:ring-ring",
 					{
 						"bg-card/70": customBackgroundImage,
 					},
@@ -174,11 +174,11 @@ export default function ServerOverview({
 						<section className="flex items-start flex-row z-10 pr-0 gap-1">
 							<NumericText
 								value={`↑${formatBytes(up)}`}
-								className="sm:text-[12px] text-[10px] text-blue-800 dark:text-blue-400  text-nowrap font-medium"
+								className="sm:text-[12px] text-[10px] text-primary dark:text-primary  text-nowrap font-medium"
 							/>
 							<NumericText
 								value={`↓${formatBytes(down)}`}
-								className="sm:text-[12px] text-[10px]  text-purple-800 dark:text-purple-400  text-nowrap font-medium"
+								className="sm:text-[12px] text-[10px]  text-primary dark:text-primary  text-nowrap font-medium"
 							/>
 						</section>
 						<section className="flex flex-col sm:flex-row -mr-1 sm:items-center items-start gap-1">

@@ -24,7 +24,7 @@ export default function PlanInfo({
 			{parsedData.planDataMod.bandwidth !== "" && (
 				<p
 					className={cn(
-						"text-[9px] bg-blue-600 dark:bg-blue-800 text-blue-200 dark:text-blue-300  w-fit rounded-[5px] px-[3px] py-[1.5px]",
+						"text-[9px] bg-primary dark:bg-primary text-primary dark:text-primary  w-fit rounded-[5px] px-[3px] py-[1.5px]",
 					)}
 				>
 					{parsedData.planDataMod.bandwidth}
@@ -33,7 +33,7 @@ export default function PlanInfo({
 			{parsedData.planDataMod.trafficVol !== "" && (
 				<p
 					className={cn(
-						"text-[9px] bg-green-600 text-green-200 dark:bg-green-800 dark:text-green-300  w-fit rounded-[5px] px-[3px] py-[1.5px]",
+						"text-[9px] bg-primary text-primary dark:bg-primary dark:text-primary  w-fit rounded-[5px] px-[3px] py-[1.5px]",
 					)}
 				>
 					{parsedData.planDataMod.trafficVol}
@@ -42,7 +42,7 @@ export default function PlanInfo({
 			{parsedData.planDataMod.IPv4 === "1" && (
 				<p
 					className={cn(
-						"text-[9px] bg-purple-600 text-purple-200 dark:bg-purple-800 dark:text-purple-300  w-fit rounded-[5px] px-[3px] py-[1.5px]",
+						"text-[9px] bg-primary text-primary dark:bg-primary dark:text-primary  w-fit rounded-[5px] px-[3px] py-[1.5px]",
 					)}
 				>
 					IPv4
@@ -60,7 +60,7 @@ export default function PlanInfo({
 			{parsedData.planDataMod.networkRoute && (
 				<p
 					className={cn(
-						"text-[9px] bg-blue-600 text-blue-200 dark:bg-blue-800 dark:text-blue-300  w-fit rounded-[5px] px-[3px] py-[1.5px]",
+						"text-[9px] bg-primary text-primary dark:bg-primary dark:text-primary  w-fit rounded-[5px] px-[3px] py-[1.5px]",
 					)}
 				>
 					{networkRoutes.map((route, index) => {

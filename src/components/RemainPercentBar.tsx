@@ -19,7 +19,7 @@ export default function RemainPercentBar({
 					? "bg-red-500"
 					: value < 70
 						? "bg-orange-400"
-						: "bg-green-500"
+						: "bg-primary"
 			}
 			className={cn("h-[3px] rounded-sm w-[70px]", className)}
 		/>

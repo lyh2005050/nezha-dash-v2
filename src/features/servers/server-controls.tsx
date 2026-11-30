@@ -48,9 +48,9 @@ export function ServerControls({
 				<button
 					onClick={toggleMap}
 					className={cn(
-						"inset-shadow-2xs inset-shadow-white/20 flex cursor-pointer flex-col items-center gap-0 rounded-[50px] bg-blue-100 p-2.5 text-blue-600 transition-all dark:bg-blue-900 dark:text-blue-100",
+						"inset-shadow-2xs inset-shadow-white/20 flex cursor-pointer flex-col items-center gap-0 rounded-[50px] bg-accent p-2.5 text-primary transition-all dark:bg-primary dark:text-primary",
 						{
-							"inset-shadow-black/20 bg-blue-600 text-white dark:bg-blue-100 dark:text-blue-600":
+							"inset-shadow-black/20 bg-primary text-white dark:bg-accent dark:text-primary":
 								showMap === "1",
 						},
 						{
@@ -64,9 +64,9 @@ export function ServerControls({
 					<button
 						onClick={toggleServices}
 						className={cn(
-							"inset-shadow-2xs inset-shadow-white/20 flex cursor-pointer flex-col items-center gap-0 rounded-[50px] bg-blue-100 p-2.5 text-blue-600 transition-all dark:bg-blue-900 dark:text-blue-100",
+							"inset-shadow-2xs inset-shadow-white/20 flex cursor-pointer flex-col items-center gap-0 rounded-[50px] bg-accent p-2.5 text-primary transition-all dark:bg-primary dark:text-primary",
 							{
-								"inset-shadow-black/20 bg-blue-600 text-white dark:bg-blue-100 dark:text-blue-600":
+								"inset-shadow-black/20 bg-primary text-white dark:bg-accent dark:text-primary":
 									showServices === "1",
 							},
 							{
@@ -80,9 +80,9 @@ export function ServerControls({
 				<button
 					onClick={toggleInline}
 					className={cn(
-						"inset-shadow-2xs inset-shadow-white/20 flex cursor-pointer flex-col items-center gap-0 rounded-[50px] bg-blue-100 p-2.5 text-blue-600 transition-all dark:bg-blue-900 dark:text-blue-100",
+						"inset-shadow-2xs inset-shadow-white/20 flex cursor-pointer flex-col items-center gap-0 rounded-[50px] bg-accent p-2.5 text-primary transition-all dark:bg-primary dark:text-primary",
 						{
-							"inset-shadow-black/20 bg-blue-600 text-white dark:bg-blue-100 dark:text-blue-600":
+							"inset-shadow-black/20 bg-primary text-white dark:bg-accent dark:text-primary":
 								inline === "1",
 						},
 						{
@@ -106,7 +106,7 @@ export function ServerControls({
 							customBackgroundImage,
 					},
 					{
-						" text-blue-600  dark:text-blue-400": sortType !== "default",
+						" text-primary  dark:text-primary": sortType !== "default",
 					},
 				)}
 			>

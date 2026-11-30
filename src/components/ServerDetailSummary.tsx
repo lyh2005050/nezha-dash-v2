@@ -100,7 +100,7 @@ function UsageBar({ value }: UsageBarProps) {
 					? "bg-red-500"
 					: value > 70
 						? "bg-orange-400"
-						: "bg-green-500"
+						: "bg-primary"
 			}
 			className={"h-[3px] rounded-sm bg-stone-200 dark:bg-stone-800"}
 		/>

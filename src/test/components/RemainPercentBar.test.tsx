@@ -17,6 +17,6 @@ describe("RemainPercentBar", () => {
 		expect(progress.firstElementChild).toHaveClass("bg-orange-400");
 
 		rerender(<RemainPercentBar value={70} />);
-		expect(progress.firstElementChild).toHaveClass("bg-green-500");
+		expect(progress.firstElementChild).toHaveClass("bg-primary");
 	});
 });
