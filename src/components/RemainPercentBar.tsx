@@ -15,11 +15,7 @@ export default function RemainPercentBar({
 			aria-labelledby={"Server Usage Bar"}
 			value={value}
 			indicatorClassName={
-				value < 30
-					? "bg-red-500"
-					: value < 70
-						? "bg-orange-400"
-						: "bg-primary"
+				value < 30 ? "bg-red-500" : value < 70 ? "bg-orange-400" : "bg-primary"
 			}
 			className={cn("h-[3px] rounded-sm w-[70px]", className)}
 		/>

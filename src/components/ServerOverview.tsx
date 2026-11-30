@@ -151,12 +151,9 @@ export default function ServerOverview({
 				</CardContent>
 			</Card>
 			<Card
-				className={cn(
-					"group ring-1 hover:ring-ring dark:hover:ring-ring",
-					{
-						"bg-card/70": customBackgroundImage,
-					},
-				)}
+				className={cn("group ring-1 hover:ring-ring dark:hover:ring-ring", {
+					"bg-card/70": customBackgroundImage,
+				})}
 			>
 				<CardContent
 					className={cn(
