@@ -55,7 +55,7 @@ export const ServiceTrackerClient: React.FC<ServiceTrackerProps> = ({
 	return (
 		<div
 			className={cn(
-				"w-full space-y-3 bg-white px-4 py-4  rounded-lg border bg-card text-card-foreground shadow-lg shadow-primary/40 dark:shadow-none",
+				"w-full space-y-3 px-4 py-4  rounded-lg border bg-card text-card-foreground shadow-lg shadow-primary/40 dark:shadow-none",
 				className,
 				{
 					"bg-card/70": customBackgroundImage,

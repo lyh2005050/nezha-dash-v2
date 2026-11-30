@@ -100,9 +100,9 @@ export function ServerControls({
 			</section>
 			<div
 				className={cn(
-					"flex h-8 items-center rounded-full border border-border bg-white text-sm text-muted-foreground shadow-xs transition-all dark:border-border dark:bg-primary dark:text-primary dark:shadow-none shrink-0",
+					"flex h-8 items-center rounded-full border border-border bg-primary text-sm text-muted-foreground shadow-xs transition-all dark:border-border dark:bg-primary dark:text-primary dark:shadow-none shrink-0",
 					{
-						"dark:border-border/80 dark:bg-primary/80 bg-white/75":
+						"dark:border-border/80 dark:bg-primary/80 bg-card/75":
 							customBackgroundImage,
 					},
 					{

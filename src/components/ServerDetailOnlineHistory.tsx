@@ -136,7 +136,7 @@ function DaysSelector({
 		>
 			{indicator && (
 				<div
-					className="active-indicator-fade-in absolute left-0 top-0 z-10 bg-white dark:bg-background rounded-full ring-1 ring-border/60 dark:ring-border/40"
+					className="active-indicator-fade-in absolute left-0 top-0 z-10 bg-background dark:bg-background rounded-full ring-1 ring-border/60 dark:ring-border/40"
 					style={{
 						height: indicator.height,
 						transform: `translate(${indicator.x}px, ${indicator.y}px)`,
@@ -200,7 +200,7 @@ function PeriodsModeSwitch({
 		>
 			{indicator && (
 				<div
-					className="active-indicator-fade-in absolute left-0 top-0 z-10 bg-white dark:bg-background rounded-[5px] ring-1 ring-border/60 dark:ring-border/40"
+					className="active-indicator-fade-in absolute left-0 top-0 z-10 bg-background dark:bg-background rounded-[5px] ring-1 ring-border/60 dark:ring-border/40"
 					style={{
 						height: indicator.height,
 						transform: `translate(${indicator.x}px, ${indicator.y}px)`,

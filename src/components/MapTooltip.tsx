@@ -20,7 +20,7 @@ const MapTooltip = memo(function MapTooltip() {
 
 	return (
 		<div
-			className="tooltip-animate absolute hidden lg:block bg-white dark:bg-primary px-2 py-1 rounded shadow-lg text-sm dark:border dark:border-border z-50"
+			className="tooltip-animate absolute hidden lg:block bg-primary dark:bg-primary px-2 py-1 rounded shadow-lg text-sm dark:border dark:border-border z-50"
 			data-testid="map-tooltip"
 			key={tooltipData.country}
 			style={{
@@ -53,7 +53,7 @@ const MapTooltip = memo(function MapTooltip() {
 					<button
 						key={server.id}
 						type="button"
-						className="flex items-center gap-1.5 py-0.5 text-muted-foreground transition-colors hover:text-black dark:text-muted-foreground dark:hover:text-white"
+						className="flex items-center gap-1.5 py-0.5 text-muted-foreground transition-colors hover:text-foreground dark:hover:text-foreground"
 						onClick={() => {
 							saveMainPageScrollPosition();
 							navigate(`/server/${server.id}`);

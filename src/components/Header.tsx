@@ -174,8 +174,8 @@ function Header({
 							variant="outline"
 							size="sm"
 							onClick={handleBackgroundToggle}
-							className={cn("rounded-full px-[9px] bg-white dark:bg-black", {
-								"bg-white/70 dark:bg-black/70": customBackgroundImage,
+							className={cn("rounded-full px-[9px] bg-card dark:bg-card", {
+								"bg-card/70 dark:bg-card/70": customBackgroundImage,
 								"hidden sm:block": customMobileBackgroundImage,
 							})}
 						>
@@ -188,9 +188,9 @@ function Header({
 						onClick={connected ? undefined : reconnect}
 						aria-label={connected ? undefined : t("retry")}
 						className={cn(
-							"hover:bg-white dark:hover:bg-black cursor-default rounded-full flex items-center px-[9px] bg-white dark:bg-black",
+							"hover:bg-secondary dark:hover:bg-secondary cursor-default rounded-full flex items-center px-[9px] bg-card dark:bg-card",
 							{
-								"bg-white/70 dark:bg-black/70": customBackgroundImage,
+								"bg-card/70 dark:bg-card/70": customBackgroundImage,
 							},
 						)}
 					>
@@ -287,7 +287,7 @@ export function RefreshToast() {
 	if (!needReconnect) return null;
 
 	return (
-		<div className="refresh-toast-animate fixed left-1/2 -translate-x-1/2 top-8 z-999 flex items-center justify-between gap-4 rounded-[50px] border border-solid bg-white px-2 py-1.5 shadow-xl shadow-black/5 dark:border-border dark:bg-primary dark:shadow-none">
+		<div className="refresh-toast-animate fixed left-1/2 -translate-x-1/2 top-8 z-999 flex items-center justify-between gap-4 rounded-[50px] border border-solid bg-primary px-2 py-1.5 shadow-xl shadow-black/5 dark:border-border dark:bg-primary dark:shadow-none">
 			<section className="flex items-center gap-1.5">
 				<LoadingSpinner />
 				<p className="text-[12.5px] font-medium">{t("refreshing")}...</p>

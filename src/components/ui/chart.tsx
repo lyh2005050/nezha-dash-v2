@@ -237,7 +237,7 @@ const ChartTooltipContent = React.forwardRef<
 				)}
 
 				<div
-					className={cn("grid gap-1.5 bg-white px-2.5 py-1.5 dark:bg-black", {
+					className={cn("grid gap-1.5 bg-card px-2.5 py-1.5 dark:bg-card", {
 						"border-t": !nestLabel,
 					})}
 				>
